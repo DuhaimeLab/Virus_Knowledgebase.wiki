@@ -4,7 +4,7 @@ See the index to the right. Feel free to add topics and resources as you are ins
 
 Here is a list of topics we started discussing last fall. These will hopefully develop into their own pages, or parts of pages, as folks learn more about these topics. Add topics you'd like to learn about here. We can use this to focus our next round of lab meetings.
 
-* concentrating viruses for sequencing and other applications: iron chloride flocculation, tangential flow filtration
+* concentrating viruses for sequencing and other applications: [iron chloride flocculation](https://link.springer.com/protocol/10.1007%2F978-1-4939-7343-9_4), tangential flow filtration
 * counting viruses: microscopy, flow cytometry, plaque assays
 * iVirus applications: vConTACT (taxonomy/networks of relatedness)
 * predicting viruses from omics datasets: VirSorter, VirFinder
