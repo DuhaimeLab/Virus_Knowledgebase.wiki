@@ -1,3 +1,3 @@
 ### list user-accessible Flux allocations
 
-`$mdiag -u <username>`
+`username$ mdiag -u <username>`
