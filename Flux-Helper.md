@@ -5,7 +5,7 @@ Fortunately, bioinformatics developers have joined together to help by creating 
 
 I (Jordan Gumm) personally use an Anaconda environment as my default environment.  I also use these environments to encapsulate dependencies for each tool I create.  I have come to find that modularity is key when building and maintaining a large array of software and associated dependencies.  It's never fun when you accidentally end up with conflicting dependencies!
 
-To install Anaconda (update this version periodically) and have it load in each session you launch in Flux, run the following commands in a login node and make sure to specify that you want the path added to your .bashrc file:
+To install Anaconda (update this version periodically on [Anaconda's main site](https://repo.continuum.io/archive/)) and have it load in each session you launch in Flux, run the following commands in a login node and make sure to specify that you want the path added to your .bashrc file:
 
 ```
 $ wget https://repo.anaconda.com/archive/Anaconda3-5.3.0-Linux-x86_64.sh
@@ -18,5 +18,7 @@ $ source ~/.bashrc
 # Flux Command Quick Reference
 
 ### list user-accessible Flux allocations
+`$ mdiag -u <username>`
 
-`prompt$ mdiag -u <username>`
+### list user jobs
+`$ qstat -u <username>`
