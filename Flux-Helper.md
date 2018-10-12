@@ -10,6 +10,7 @@ To install Anaconda and have it load in each session you launch in Flux, run the
 ```
 $ wget https://repo.anaconda.com/archive/Anaconda-latest-Linux-x86_64.sh
 $ ./Anaconda-latest-Linux-x86_64.sh
+$ source ~/.bashrc
 ```
 
 
