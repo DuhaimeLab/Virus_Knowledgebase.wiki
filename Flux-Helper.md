@@ -9,7 +9,8 @@ To install Anaconda (update this version periodically) and have it load in each 
 
 ```
 $ wget https://repo.anaconda.com/archive/Anaconda3-5.3.0-Linux-x86_64.sh
-$ ./Anaconda-latest-Linux-x86_64.sh
+$ chmod +x Anaconda3-5.3.0-Linux-x86_64.sh
+$ ./Anaconda3-5.3.0-Linux-x86_64.sh
 $ source ~/.bashrc
 ```
 
