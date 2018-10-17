@@ -14,6 +14,13 @@ $ ./Anaconda3-5.3.0-Linux-x86_64.sh
 $ source ~/.bashrc
 ```
 
+# Flux Info
+
+### Flux Account Types
+[Flux Account Documentation](https://arc-ts.umich.edu/flux-user-guide/)
+* flux
+* fluxm
+* fluxod
 
 # Flux Command Quick Reference
 
